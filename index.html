@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Welcome Into Your Brain</h1>
+<h2 id="monthId"></h2>
+<hr>
+</header>
+<main>
+<div id="celleDelCalendario">   
+</div>
+<h2>Add Your Events</h2>
+<p id="numeroDelGiornoCliccato"> </p>
+<div id="aggiungiAppuntamenti">
+    <form action="" id="idForm">
+        <label for="nome">What</label><br>
+    <input type="text" id="nomeId" name="nome" required><br><br>
+
+    <label for="data">When</label><br>
+    <input type="date" id="dataId" name="data" required><br><br>
+    
+    <label for="ora">Time</label><br>
+    <input type="time" id="oraId" name="ora" required><br><br>
+
+    <button type="submit" id="buttonId">Save & Forget</button>
+
+    </form>
+</div>
+</main>
+<footer>
+    <h2>Appointments of the day</h2>
+    <ul id="listaAppuntamentiGiornata"></ul>
+</footer>
+<script src="proj.js"></script>   
+</body>
+</html>
+<table>
